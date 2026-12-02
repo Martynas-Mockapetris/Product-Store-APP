@@ -2,6 +2,7 @@ import { useState } from 'react';
 import Controls from './components/Controls';
 import Navbar from './components/Navbar';
 import Home from './components/Home';
+import IPhone from './components/IPhone';
 
 const App = () => {
   const [frameZoom, setFrameZoom] = useState(false);
@@ -21,7 +22,8 @@ const App = () => {
         <Navbar activePage={activePage} onNavClick={handleNavClick} />
         <Controls toggleZoom={toggleZoom} frameZoom={frameZoom} />
         <div className="grow">
-          <Home />
+          {/* <Home /> */}
+          <IPhone />
         </div>
       </div>
     </div>
