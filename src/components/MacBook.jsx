@@ -30,7 +30,7 @@ const MacBook = () => {
       </div>
       <div className="flex flex-col 2xl:p-4 md:items-start items-center">
         <div className="w-80 h-64 2xl:mb-0 mb-8">
-          <img src={currentColor.img} alt={`MacBook Air ${currentColor.chip}`} className="w-72 xl:w-52 w-48 h-full 2xl:mt-0 sm:mt-6" />
+          <img src={currentColor.img} alt={`MacBook Air ${currentColor.chip}`} className="w-48 xl:w-52 2xl:w-72 h-full 2xl:mt-0 sm:mt-6" />
           <span className="2xl:text-lg xl:text-sm font-medium text-gray-800 mb-2 text-center md:text-left ">{currentColor.label}</span>
           <div className="flex space-x-2 mb-4 md:text-left justify-center md:justify-start">
             {currentMb.colors.map((color, colorIndex) => (
