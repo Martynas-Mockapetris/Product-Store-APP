@@ -6,7 +6,7 @@ const Watch = () => {
       <h1 className="2xl:text-4xl xl:text-3xl md:text-2xl font-semibold text-gray-800 mb-8">Which Apple Watch model do you want?</h1>
       <div className="w-full flex justify-around">
         {watchModels.map((model, index) => (
-          <div className="w-60 flex grow flex-col justify-start items-start group">
+          <div className={`w-60 flex grow flex-col justify-start items-start group ${index === 2 ? "hidden md:flex" : ""}`}>
             <div key={index} className="w-full h-64 mb-4 overflow-hidden relative">
               <img src={model.imgs[0]} alt={model.name} className="absolute w-full h-full object-contain opacity-100 group-hover:opacity-0 transition duration-300" />
               <img src={model.imgs[1]} alt={model.name} className="absolute w-full h-full object-contain opacity-0 group-hover:opacity-100 transition duration-300" />
