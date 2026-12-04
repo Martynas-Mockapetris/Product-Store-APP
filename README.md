@@ -2,6 +2,10 @@
 
 An interactive product showcase built with React, featuring a modern interface inspired by product presentation experience. Explore different devices, switch between product models and colours, and enjoy a responsive, customizable browsing experience.
 
+## 🌐 Live Demo
+
+**[🚀 Visit Product Store](https://martynas-mockapetris.github.io/Product-Store-APP/)**
+
 ## ✨ Features
 
 - **Interactive Product Navigation** – Navigate between dedicated product pages.
