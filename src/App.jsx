@@ -6,6 +6,7 @@ import IPhone from './components/IPhone';
 import MacBook from './components/MacBook';
 import Watch from './components/Watch';
 import IMac from './components/IMac';
+import PageTransition from './components/PageTransition';
 
 const App = () => {
   const [frameZoom, setFrameZoom] = useState(false);
@@ -25,11 +26,13 @@ const App = () => {
         <Navbar activePage={activePage} onNavClick={handleNavClick} />
         <Controls toggleZoom={toggleZoom} frameZoom={frameZoom} />
         <div className="grow">
-          {/* <Home /> */}
-          {/* <IPhone /> */}
-          {/* <MacBook /> */}
-          {/* <Watch /> */}
-          <IMac />
+          <PageTransition activePage={activePage}>
+            <Home />
+            <IPhone />
+            <MacBook />
+            <Watch />
+            <IMac />
+          </PageTransition>
         </div>
       </div>
     </div>
