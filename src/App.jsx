@@ -27,7 +27,7 @@ const App = () => {
         <Controls toggleZoom={toggleZoom} frameZoom={frameZoom} />
         <div className="grow">
           <PageTransition activePage={activePage}>
-            <Home />
+            <Home onNavigate={handleNavClick} />
             <IPhone />
             <MacBook />
             <Watch />
