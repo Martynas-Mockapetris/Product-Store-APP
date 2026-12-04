@@ -20,11 +20,15 @@ const App = () => {
     setFrameZoom(!frameZoom);
   };
 
+  const resetPage = () => {
+    setActivePage(0);
+  };
+
   return (
     <div className="w-full h-screen grid place-items-center">
       <div className={`${frameZoom && 'min-w-[97vw] min-h-[97vh]'} w-[70vw] h-[85vh] min-w-[70vw] min-h-[85vh] max-w-[90vw] max-h-[90vh] border border-gray-300 rounded-2xl resize overflow-auto relative transition-all duration-200 flex`}>
         <Navbar activePage={activePage} onNavClick={handleNavClick} />
-        <Controls toggleZoom={toggleZoom} frameZoom={frameZoom} />
+        <Controls toggleZoom={toggleZoom} frameZoom={frameZoom} resetPage={resetPage} activePage={activePage} />
         <div className="grow">
           <PageTransition activePage={activePage}>
             <Home onNavigate={handleNavClick} />
