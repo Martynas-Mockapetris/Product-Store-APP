@@ -1,5 +1,4 @@
 import { watchModels } from '../data/index';
-import { useState } from 'react';
 
 const Watch = () => {
   return (
