@@ -1,4 +1,4 @@
-# 🍎 Apple Product Store
+# Product Store
 
 An interactive product showcase built with React, featuring a modern interface inspired by product presentation experience. Explore different devices, switch between product models and colours, and enjoy a responsive, customizable browsing experience.
 
